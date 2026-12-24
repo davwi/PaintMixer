@@ -7,7 +7,7 @@ PaintMixer implements a paint mixture formulation system for turbid media, i.e. 
 
 You can use PaintMixer within `GIMP` to formulate the paint mixture recipes for a given image. 
 
-+ With the `pypi` version use:
++ Intallation with the `PYPI` version:
 
 ```bash
 python3 -m pip install "paintmixer[gimp]" \
@@ -17,7 +17,7 @@ python3 -m pip install "paintmixer[gimp]" \
       "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"
 ```
 
-+ From the project root execute `python3 -m pip install ".[gimp]" --target="$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps" --break-system-packages && cp outlined3.py "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"`. 
++ Or alternatively from the repository root: `python3 -m pip install ".[gimp]" --target="$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps" --break-system-packages && cp outlined3.py "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"` 
 
 The plug-in should show up in the `GUI` under the horizontal tab named `Plugins` at the top. The results will be printed in the error console; its best to add that tab to the sidebar. Tested with `GIMP 3.0.4`.
 
