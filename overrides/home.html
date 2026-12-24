@@ -1,0 +1,89 @@
+
+{% extends "base.html" %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+{% block styles %}
+{{ super() }}
+<style>
+
+
+
+
+/*  Remove left nav and right TOC on all screen sizes */
+  .md-sidebar--primary,
+  .md-sidebar--secondary {
+    display: none !important;
+  }
+
+  /*  Expand up to 120ch, fluidly shrinking to fill 100% on narrower viewports */
+  .md-main__inner {
+    text-align: justify;
+    width: 100% !important;
+    max-width: min(120ch, 100% - 2rem) !important;
+    margin-inline: auto !important;
+  }
+
+  /*  Ensure the content column inside expands to occupy that full width */
+  .md-content {
+    max-width: 100% !important;
+  }
+
+.background-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: 85% 10%;
+  background-attachment: scroll;
+  z-index: -1;
+  /*background-image: url('assets/patches_acrylic_v2.jpg');*/
+  transition: filter 0.1s ease;
+}
+
+.background-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: background 0.1s ease;
+}
+
+[data-md-color-scheme="default"] .background-image {
+  filter: contrast(0.5) saturate(0.3);
+  transform: none;
+}
+
+[data-md-color-scheme="default"] .background-image::after {
+  background: transparent;
+}
+
+[data-md-color-scheme="slate"] .background-image {
+  filter: saturate(0.4) contrast(1.1);
+  transform: none;
+}
+
+[data-md-color-scheme="slate"] .background-image::after {
+  background: rgba(10, 25, 50, 0.72);
+}
+
+</style>
+{% endblock %}
+
+{% block content %}
+
+<div class="background-image"></div>
+
+<br>
+
+<h1>A Color Formulation System for Artist's Paints</h1>
+
+<p>
+While color formulation systems are widely used, from color technology and quality control engineering to visual arts and culture, a gap in available knowledge remains as, to the best of our knowledge, specifically considering systems that can match to a color space specification rather than a given reflectance curve target, none of them are sufficiently accurate and open sourced, or their implementation documented. This research documents a viable approach regarding the implementation of formulation systems for the metameric matching of color coordinates using opaque artist's paints. Based on spectrophotometric measurements of paint mixtures, we show that the two-constant Saunderson--Kubelka--Munk model is a suitable optical model to characterize the colorants, introduce both gradient-based and metaheuristic optimization approaches to the color mixing problem, and compare their performance in finding colorant combinations that match target color coordinates. We devise an image processing procedure to efficiently extract colorimetric targets from a digital reference image. The evaluation of formulation results, for a selection of targets, reveals superior color matching performance, and range of features, in comparison to the existing systems examined. This research can inform future approaches to color formulation tasks and aid in the further development of such systems.</p>
+
+{% endblock %}
+
+

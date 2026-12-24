@@ -1,0 +1,19 @@
+<!-- https://squidfunk.github.io/mkdocs-material/customization/#extending-the-theme -->
+<!-- Copyright and theme information -->
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+      <a href="{{ 'legal_notice.html' | url }}">&#10140; legal notice, privacy policy</a>
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a
+      href="https://squidfunk.github.io/mkdocs-material/"
+      target="_blank" rel="noopener"
+    >
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>

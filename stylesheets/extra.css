@@ -1,0 +1,339 @@
+/* Enable word-wrap for code blocks 
+pre code {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+*/
+
+
+/* References */
+.csl-bib-body {
+    display: block;
+    margin-top: 2em;
+}
+
+.csl-entry {
+    display: flex !important;
+    margin-bottom: 1em;
+    align-items: flex-start;
+}
+
+.csl-left-margin {
+    flex: 0 0 3em;
+    font-weight: bold;
+}
+
+.csl-right-inline {
+    flex: 1;
+}
+
+@media screen and (max-width: 630px) {
+  img {
+    padding: 5px;
+    width: 450px;
+    }
+  video {
+    padding: 1%;
+    width: 98%;
+    }
+  }
+  @media screen and (min-width: 630px) {
+  .column {
+    float: left;
+    width: 49.5%;
+    padding: 0.25%;
+  }
+  /* Clearfix (clear floats) */
+  .row::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+  img {
+    width:70%;
+    }
+  }
+  @media print {
+    .column {
+    float: left;
+    width: 45%;
+    padding: 5px;
+  }
+  /* Clearfix (clear floats) */
+  .row::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+  }
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f2f3f4; /*#Anti-flash white #f2f3f4 */
+  --md-primary-bg-color: #f2f3f4; /*header font color */
+  --md-code-bg-color:    #e2e3e4;
+  --md-footer-bg-color--dark: #525354; /*footer in darkmode*/
+  --md-footer-bg-color: #828384; /*page turn button*/
+  --md-primary-fg-color: #525354;
+  --md-typeset-a-color:#0050DD;
+}
+
+/*Control background color in slate scheme
+https://github.com/squidfunk/mkdocs-material/blob/master/src/templates/assets/stylesheets/main/_colors.scss
+*/
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #171717;
+  --md-primary-bg-color: #f2f3f4;
+  --md-default-bg-color: #171717;
+  --md-footer-bg-color--dark: #171717; /*footer in darkmode*/
+  --md-footer-bg-color: #202020; /*page turn button*/
+
+  /* custom: invert images in dark mode with the img class attribute "invert"*/
+  img.invert {
+      -webkit-filter: invert(0.8);
+      filter: invert(1);
+  }
+  }
+
+/* Container for the whole float */
+.figure-container {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+/* Flex row respecting LaTeX widths (approx. 30% : 30% : 40%) */
+.subfigures-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+/* Base subfigure styling */
+.sub-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Proportional flex-basis matching \textwidth in LaTeX */
+.sub-figure-narrow {
+  flex: 2.95;
+}
+
+.sub-figure-wide {
+  flex: 3.95;
+}
+
+.sub-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Subcaptions */
+.sub-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+/* Main Caption */
+.main-caption {
+  margin-top: 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #222;
+}
+
+.caption-label {
+  font-weight: 700;
+}
+
+/* Mobile responsive collapse to single column */
+@media (max-width: 768px) {
+  .subfigures-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.75rem;
+  }
+  
+  .sub-figure-narrow,
+  .sub-figure-wide {
+    width: 100%;
+    max-width: 480px;
+  }
+}
+
+/* Container for the 16 subfigures */
+.subfigure-grid-16 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 4 columns on desktop */
+  gap: 12px;
+  margin: 1.5rem 0 1rem 0;
+}
+
+.subfigure-grid-16 .sub-item {
+  margin: 0;
+  text-align: center;
+}
+
+.subfigure-grid-16 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.subfigure-grid-16 figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Tablet view */
+@media (max-width: 900px) {
+  .subfigure-grid-16 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+  .subfigure-grid-16 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Container for the 3 subfigures */
+.figure-row-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns on desktop */
+  gap: 1.25rem;                          /* Space between images */
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.figure-row-3 .sub-figure {
+  margin: 0;
+  text-align: center;
+}
+
+.figure-row-3 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.figure-row-3 figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.main-caption {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* Mobile & narrow tablet fallback: stack vertically */
+@media (max-width: 768px) {
+  .figure-row-3 {
+    grid-template-columns: 1fr; /* Single vertical column */
+    gap: 1.5rem;
+  }
+}
+
+
+/* Container for the 3x3 layout */
+.figure-grid-3x3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 1rem;                             /* Gap between grid cells */
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.figure-grid-3x3 .sub-item {
+  margin: 0;
+  text-align: center;
+}
+
+.figure-grid-3x3 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.figure-grid-3x3 figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.main-caption {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* Tablet view (2 columns, last item spans full width or centers) */
+@media (max-width: 820px) {
+  .figure-grid-3x3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile view (single vertical column) */
+@media (max-width: 480px) {
+  .figure-grid-3x3 {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+/* --- Fix Code Block Listing Display --- */
+.listing-container {
+  margin: 1.5rem 0;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background-color: #f6f8fa;
+  overflow: hidden;
+  text-align: left !important;
+}
+
+.listing-container pre {
+  margin: 0 !important;
+  padding: 1rem !important;
+  background-color: #f6f8fa !important;
+  text-align: left !important;
+  overflow-x: auto;
+  line-height: 1.45;
+}
+
+.listing-container pre code {
+  display: block !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  text-align: left !important;
+  color: inherit;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.875rem;
+  white-space: pre;
+}
+
+/* Caption formatting */
+.listing-container figcaption {
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  color: #555;
+  background-color: #eaeef2;
+  border-top: 1px solid #d0d7de;
+  text-align: left;
+}
