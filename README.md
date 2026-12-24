@@ -5,7 +5,21 @@ PaintMixer implements a paint mixture formulation system for turbid media, i.e. 
 
 ## Installation as GIMP Plug-In (GNU/Linux)
 
-You can use PaintMixer within `GIMP` to formulate the paint mixture recipes for a given image. From the project root execute `python3 -m pip install ".[gimp]" --target="$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps" --break-system-packages && cp outlined3.py "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"`. The plug-in should show up in the `GUI` under the horizontal tab named `Plugins` at the top. The results will be printed in the error console; its best to add that tab to the sidebar. Tested with `GIMP 3.0.4`.
+You can use PaintMixer within `GIMP` to formulate the paint mixture recipes for a given image. 
+
++ With the `pypi` version use:
+
+```bash
+python3 -m pip install "paintmixer[gimp]" \
+  --target="$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps" \
+  --break-system-packages \
+&& cp "$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps/paintmixer/paintmixer_data/outlined3/outlined3.py" \
+      "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"
+```
+
++ From the project root execute `python3 -m pip install ".[gimp]" --target="$HOME/.config/GIMP/3.0/plug-ins/outlined3/deps" --break-system-packages && cp outlined3.py "$HOME/.config/GIMP/3.0/plug-ins/outlined3/"`. 
+
+The plug-in should show up in the `GUI` under the horizontal tab named `Plugins` at the top. The results will be printed in the error console; its best to add that tab to the sidebar. Tested with `GIMP 3.0.4`.
 
 <p align="center">
   <img src="/paintmixer_docs/docs/assets/pandoc_tex_to_md/gui.jpg" width="60%" style="max-width: 400px;" alt="GUI">
