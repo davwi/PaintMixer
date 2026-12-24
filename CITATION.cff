@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "PaintMixer"
+authors:
+  - family-names: "Wittig"
+    given-names: "David"
+version: "v0.0.5"
+date-released: "2026-12-24"
+url: "https://github.com/davwi/PaintMixer"

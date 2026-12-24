@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paintmixer"
+version = "v0.0.5"
+description = "PaintMixerPackage"
+authors = [
+  { name="davwi" },
+]
+readme = "README.md"
+license = {file = "LICENSE"}
+# NOTICE is automatically included
+
+requires-python = ">=3, <4"
+keywords = ["python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "matplotlib == 3.9.2",
+    "numpy == 2.1.2",
+    "pandas == 2.2.3",
+    "scipy == 1.14.1",
+    "jax[cpu] == 0.10.2",
+]
+
+[project.optional-dependencies]
+gamut = [
+    "alphashape == 1.3.1", 
+	"trimesh == 4.12.2",
+    "pillow == 11.2.1",
+]
+optimize = [
+	"pygmo == 2.19.8",
+	"optuna == 4.9.0",
+]
+docs = [
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.6.0",
+    "mkdocs-bibtex>=4.2.0",
+    "mkdocstrings>=1.0.0",  #"mkdocstrings[python]>=1.0.0",
+    "mkdocstrings-python-legacy>=0.2.7",
+    "pypandoc_binary>=1.15",
+]
+full = [
+	"paintmixer[gamut]",
+	"paintmixer[optimize]",
+    "paintmixer[docs]",
+]
+gimp = [
+    "paintmixer[full]",
+    "opencv-python == 4.13.0.92"
+]
+
+
+[project.urls]
+"Documentation" = "https://davwi.github.io/PaintMixer/"
+"Repository" = "https://github.com/davwi/PaintMixer"
+
+[tool.setuptools]
+packages = ["paintmixer"] # Replaces find_packages()
+# Replaces include_package_data=True
+include-package-data = true
+
+[tool.setuptools.package-data]
+# This includes the package_data dictionary
+"paintmixer" = ["paintmixer_data/Winsor_and_Newton_Professional_Acrylics.csv", "paintmixer_data/Winsor_and_Newton_Artists_Oils.csv", "paintmixer_data/Winsor_and_Newton_Professional_Acrylics_KS_dict_includeCB.pkl","paintmixer_data/outlined3/outlined3.py"]
+
+# still use requirements.txt for pinning the exact package versions of the venv with pip freeze > requirements.txt 
+# remove the /build folder in when you are done, or else it may be cached and not update the package correctly

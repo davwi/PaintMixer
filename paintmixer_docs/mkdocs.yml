@@ -1,0 +1,93 @@
+site_name: PaintMixer
+
+theme:
+  name: material
+  custom_dir: docs/overrides
+  favicon: assets/paintbrush-solid.svg # https://fontawesome.com/icons/paintbrush?f=classic&s=solid
+  logo: assets/paintbrush-solid.svg
+  features:
+    - navigation.expand
+    - navigation.footer
+    - navigation.tabs
+    - navigation.indexes
+    - content.code.annotate
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+
+draft_docs: drafts/
+
+nav:
+  - Home: index.md
+  - Design Rationale: theory.md
+  - Documentation & Guide:
+    - documentation/index.md
+    - Installation: documentation/installation.md
+    - Usage: documentation/usage.md
+    - API Reference: documentation/mkdocstring.md
+    - Release Notes: documentation/releases.md
+    - License and Notice: documentation/license_notice.md
+
+repo_url: https://github.com/davwi/PaintMixer
+repo_name: davwi/PaintMixer
+
+not_in_nav: |
+  /legal_notice.md 
+  /robots.txt
+
+copyright: Copyright &copy; 2026 David Wittig
+
+markdown_extensions:
+  - footnotes
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.arithmatex:
+      generic: true   
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
+plugins:
+  - search:
+      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+  - mkdocstrings:
+      handlers:
+        python:
+          docstring_style: google
+          examples:
+            enabled: false
+          paths: [..]
+          options:
+            show_source: true
+            show_root_heading: true
+  - offline:
+      enabled: !ENV [OFFLINE, true]
+  - bibtex:
+      bib_file: "./docs/assets/PaintMixer.bib"
+      csl_file: "./docs/assets/ieee-with-url.csl"
+  - privacy
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-svg.js
+  
+extra_css:
+  - stylesheets/extra.css

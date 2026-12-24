@@ -1,0 +1,32 @@
+# First of all, ignore everything
+*
+
+# Include some files from the root directory
+!/.github/workflows/docs.yml
+!/.github/workflows/publish-to-pypi.yml
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/NOTICE
+!/outlined3.py
+!/CITATION.cff
+
+# Include subfolder paintmixer and the files
+!/paintmixer
+!/paintmixer/*
+
+# in subfolder paintmixer inlcude the professional acrylics dataset for the usage example and the unit test
+!/paintmixer/paintmixer_data/**
+
+# Include subfolder paintmixer_tests for unit tests
+!/paintmixer_tests
+!/paintmixer_tests/**
+
+# Include subfolder paintmixer_docs for docs-as-code documentation
+!/paintmixer_docs
+!/paintmixer_docs/mkdocs.yml
+!/paintmixer_docs/docs
+!/paintmixer_docs/docs/**
+/paintmixer_docs/docs/drafts

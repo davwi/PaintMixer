@@ -1,0 +1,1 @@
+This is a timestamp of a specific commit using `git rev-parse HEAD > timestamped-commit.txt`, then `pip install opentimestamps-client` and `ots stamp timestamped-commit.txt`.
