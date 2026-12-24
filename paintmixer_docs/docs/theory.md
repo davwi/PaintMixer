@@ -41,7 +41,7 @@ We provide the necessary theoretical background in Chapter <a href="#sec:theory"
 Theories about the nature of colors appear since early recorded history in works on visual perception and natural philosophy. From Plato’s hypotheses of human color vision based on extramission, according to which the efflux of a *beam of sight* from the eye interacts with an object’s alleged particle flux emanation caused through object and (day-)light interaction, in order to elicit particle size modulated color sensation as both rays cross paths, over Ibn al-Haytham’s seminal work *Book of Optics* published in 1021 providing evidence in support of the contrary, the intromission approach where vision is thought to depend on the light entering the eye, to a burst of novel findings since the start of early modern history catalyzed by the Renaissance, the Enlightenment and the Scientific Revolution, it is clear that conceptions of color continue to evolve throughout history in a quest to unravel its elusive nature. Contemporary color science integrates various fields of research, from optics, metrology and information technology to human physiology and psychology, to give conclusive insights into the ultimately subjective sensation of color <a id="citeback-Pavlidis2021-1"></a>[\[1, pp. 1–20, 127–131\]](#ref-Pavlidis2021). From visual arts and culture to imaging and display technologies, the sense of sight permeates broad swaths of life and the color formulation software presented hereafter is consequently relevant to not just artists, conservators and educators in the fields of art and science, but more broadly applies to quality control in production engineering, imaging, printing and particularly in color reproduction tasks that need to bridge the gap between digital color representation and physical colorants.
 
 <figure id="fig:main" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/PaintMixerPackage_main_diagram-Usage_new.png" style="width:100.0%" alt="Fig. 1.1: Overview of the proposed color formulation system" />
+<img src="assets/pandoc_tex_to_md/PaintMixerPackage_main_diagram-Usage_new.png" style="width:100.0%" alt="Fig. 1.1: Overview of the proposed color formulation system" />
 <figcaption aria-hidden="true">Fig. 1.1: Overview of the proposed color formulation system</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ In this chapter we present the theoretical foundations required to solve color f
 An object’s color is the sensation experienced by the observer’s visual system via the color stimulus, the measurable property of visible radiation gathered by the observer during the viewing experience <a id="citeback-Oleari2015-1"></a>[\[2, p. 1\]](#ref-Oleari2015).[^1]
 
 <figure id="fig:eye">
-<img src="../assets/pandoc_tex_to_md/cones.png" alt="Fig. 2.1: Approximate distribution of rods and cones within the eye (visual adapted from [3])" />
+<img src="assets/pandoc_tex_to_md/cones.png" alt="Fig. 2.1: Approximate distribution of rods and cones within the eye (visual adapted from [3])" />
 <figcaption aria-hidden="true">Fig. 2.1: Approximate distribution of rods and cones within the eye (visual adapted from <span class="citation" data-cites="Wandwell1995"><a id="citeback-Wandwell1995-1"></a><a href="#ref-Wandwell1995" role="doc-biblioref">[3]</a></span>)</figcaption>
 </figure>
 
@@ -116,17 +116,17 @@ x = \frac{X}{X+Y+Z} \qquad\quad y = \frac{Y}{X+Y+Z}
   <div class="subfigures-row">
     <!-- Subfigure (a) -->
     <figure id="fig:theory_1" class="sub-figure sub-figure-narrow">
-      <img src="../assets/pandoc_tex_to_md/1_812.png" alt="Stimulus of illuminated object that meets the eye">
+      <img src="assets/pandoc_tex_to_md/1_812.png" alt="Stimulus of illuminated object that meets the eye">
       <figcaption>(a) Stimulus of illuminated object that meets the eye</figcaption>
     </figure>
     <figure id="fig:theory_2" class="sub-figure sub-figure-narrow">
-      <img src="../assets/pandoc_tex_to_md/2_812.png" alt="LMS as area under the response curves">
+      <img src="assets/pandoc_tex_to_md/2_812.png" alt="LMS as area under the response curves">
       <figcaption>
         (b) LMS as area under the response curves (<span class="arithmatex">\(\ref{eq:lms}\)</span>)
       </figcaption>
     </figure>
     <figure id="fig:theory_3" class="sub-figure sub-figure-wide">
-      <img src="../assets/pandoc_tex_to_md/3.png" alt="Color converted to equivalent xy-chromaticity coordinates">
+      <img src="assets/pandoc_tex_to_md/3.png" alt="Color converted to equivalent xy-chromaticity coordinates">
       <figcaption>
         (c) Color converted to equivalent xy-chromaticity coordinates using 
         <a href="#ref-CVRL_cie2012xyzcc2">[1]</a>, <a href="#ref-CVRL_ciexyzpr">[2]</a>
@@ -278,7 +278,7 @@ $$\begin{equation}
 \end{equation}$$
 
 <figure id="fig:difference">
-<img src="../assets/pandoc_tex_to_md/4_2.png" alt="Fig. 2.3: Reported ellipsoids of noticeable difference enlarged by a factor of ten (Ellipsoid data from [17, p. 309]; chromaticity calculated using [18], [19])" />
+<img src="assets/pandoc_tex_to_md/4_2.png" alt="Fig. 2.3: Reported ellipsoids of noticeable difference enlarged by a factor of ten (Ellipsoid data from [17, p. 309]; chromaticity calculated using [18], [19])" />
 <figcaption aria-hidden="true">Fig. 2.3: Reported ellipsoids of noticeable difference enlarged by a factor of ten (Ellipsoid data from <span class="citation" data-cites="wyszecki_stiles_1982"><a id="citeback-wyszecki_stiles_1982-1"></a><a href="#ref-wyszecki_stiles_1982" role="doc-biblioref">[17, p. 309]</a></span>; chromaticity calculated using <span class="citation" data-cites="CVRL_cie2012xyzcc2 CVRL_ciexyzpr"><a id="citeback-CVRL_cie2012xyzcc2-1"></a><a href="#ref-CVRL_cie2012xyzcc2" role="doc-biblioref">[18]</a>, <a id="citeback-CVRL_ciexyzpr-1"></a><a href="#ref-CVRL_ciexyzpr" role="doc-biblioref">[19]</a></span>)</figcaption>
 </figure>
 
@@ -323,7 +323,7 @@ We can also consider process variability (PV), as the color difference we can ex
 When an illuminant irradiates a material, the light can experience transmission, absorption and scattering, depending on the reflection and refraction that occurs. If a beam of light meets the smooth surface of a material with different refractive index (RI), the speed of light changes and specular reflection is observed, the intensity of which is described by Fresnel’s law in ($\ref{eq:fresnel}$) and the geometry of which is stated as Snell’s law in ($\ref{eq:snell}$). On a rough surface, the incident angle of the light is not uniform and therefore scattered according to its bidirectional reflectance distribution function (BRDF). This diffuse reflection also happens inside the material when the refracted rays meet various particles of different RI.
 
 <figure id="fig:physics">
-<img src="../assets/pandoc_tex_to_md/physics.png" alt="Fig. 2.4: Reflection and refraction within the paint layers" />
+<img src="assets/pandoc_tex_to_md/physics.png" alt="Fig. 2.4: Reflection and refraction within the paint layers" />
 <figcaption aria-hidden="true">Fig. 2.4: Reflection and refraction within the paint layers</figcaption>
 </figure>
 
@@ -353,7 +353,7 @@ K_1 = \frac{n_2 - n_1}{n_2 + n_1}
 #### <a id="sec:skm"></a>2.2.2 Modeling Paints with the SaundersonKubelkaMunk Model
 
 <figure id="fig:fluxes">
-<img src="../assets/pandoc_tex_to_md/physics_copy.png" alt="Fig. 2.5: Simplified two-constant Kubelka–Munk model" />
+<img src="assets/pandoc_tex_to_md/physics_copy.png" alt="Fig. 2.5: Simplified two-constant Kubelka–Munk model" />
 <figcaption aria-hidden="true">Fig. 2.5: Simplified two-constant Kubelka–Munk model</figcaption>
 </figure>
 
@@ -528,7 +528,7 @@ $$\begin{equation}
 A spectrophotometer quantifies the optical modulation between an influx illuminant’s radiance and the efflux port’s observed diffuse and specular reflection from the specimen’s surface present at the sampling aperture by finding the spectral reflectance factor $R(\lambda)$[^21] defined as the observed flux’s ratio to a perfect reflecting diffuser with $R(\lambda) = 1$ and a surface with Lambertian reflectance.[^22] The geometry is stated as *(&lt;influx angle&gt;:&lt;efflux angle&gt;)*, but a diffuse angle can be achieved by using an integration sphere[^23] and be noted as either “de” or “di”, respectively excluding or including the specular component present in the sphere for the efflux port. By using a second opening, also known as gloss trap, the Lambertian surface is interrupted at the symmetrical angle of the efflux port and the spectral component at its symmetric angle is excluded from the measurement <a id="citeback-Oleari2015-11"></a>[\[2, pp. 368–378\]](#ref-Oleari2015).
 
 <figure id="fig:spectrophotometer">
-<img src="../assets/pandoc_tex_to_md/drawing.png" alt="Fig. 2.6: Spectrophotometer with integrating sphere in (d:8°) geometry and spectrometer in Czerny–Turner configuration" />
+<img src="assets/pandoc_tex_to_md/drawing.png" alt="Fig. 2.6: Spectrophotometer with integrating sphere in (d:8°) geometry and spectrometer in Czerny–Turner configuration" />
 <figcaption aria-hidden="true">Fig. 2.6: Spectrophotometer with integrating sphere in (d:8°) geometry and spectrometer in Czerny–Turner configuration</figcaption>
 </figure>
 
@@ -576,12 +576,12 @@ Here, the G&G PLC100B-C milligram precision scale is used for weighing.[^26] The
 The set of paints used for the patches is *Winsor & Newton Professional Acrylic*.[^27] The mixtures are placed on the fiberboard in the specified pattern given in Tab. <a href="#tab:paintladder_acrylic" data-reference-type="ref" data-reference="tab:paintladder_acrylic">3.1</a>.[^28] As a visual reference, Fig. <a href="#fig:patches_acrylic_v1" data-reference-type="ref" data-reference="fig:patches_acrylic_v1">3.1</a> shows the resulting colors of these mixtures. Beyond the mixtures required for initial characterization, as stated in Section <a href="#sec:skm" data-reference-type="ref" data-reference="sec:skm">2.2.2</a>, we chose to add the masstone patch and four more mixtures with titanium white tint for each chromatic colorant, and additional mixtures between titanium white and ivory black, to extend the dataset within the spacial constraints of the fiberboard used. The impact of the dataset make-up, in terms of patch creation per colorant, is investigated in Section <a href="#sec:error_analysis" data-reference-type="ref" data-reference="sec:error_analysis">4.1</a>.
 
 <figure id="fig:patches_acrylic_v1" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/patches_acrylic_v2.jpg" alt="Fig. 3.1: Grid of paint patches used for colorant characterization of the acrylic paints" />
+<img src="assets/pandoc_tex_to_md/patches_acrylic_v2.jpg" alt="Fig. 3.1: Grid of paint patches used for colorant characterization of the acrylic paints" />
 <figcaption aria-hidden="true">Fig. 3.1: Grid of paint patches used for colorant characterization of the acrylic paints</figcaption>
 </figure>
 
 <figure id="tab:paintladder_acrylic" data-latex-placement="H">
-<img src="../assets/tables/tab_paintladder_acrylic.png" alt="Tab. 3.1: Grid of paint mixtures used for colorant characterization of acrylic paints (in percent of weight)" />
+<img src="assets/tables/tab_paintladder_acrylic.png" alt="Tab. 3.1: Grid of paint mixtures used for colorant characterization of acrylic paints (in percent of weight)" />
 <figcaption aria-hidden="true">Tab. 3.1: Grid of paint mixtures used for colorant characterization of acrylic paints (in percent of weight)</figcaption>
 </figure>
 
@@ -597,7 +597,7 @@ The measured reflectance factor arrays are extracted from the spectrophotometer 
 With all measurements taken, and their colorant composition annotated, we calculate the K and S parameters of each respective paint, as well as consider the two Saunderson correction parameters $K_1$ and $K_2$, using the two flux Saunderson–Kubelka–Munk model presented in Section <a href="#sec:skm" data-reference-type="ref" data-reference="sec:skm">2.2.2</a>. They represent our first guess for the physical characteristic of the colorant. The colorant composition annotated measurements are filtered for a colorant’s tint ladder, meaning measurements of patches composed of either the pure tint or a mixture of tint and the colorant in question.
 
 <figure id="fig:generate_KS_dict">
-<img src="../assets/pandoc_tex_to_md/unmix_cc.png" alt="Fig. 3.2: Simplified flowchart of the colorant characterization function generate_KS_dict()" />
+<img src="assets/pandoc_tex_to_md/unmix_cc.png" alt="Fig. 3.2: Simplified flowchart of the colorant characterization function generate_KS_dict()" />
 <figcaption aria-hidden="true">Fig. 3.2: Simplified flowchart of the colorant characterization function <code>generate_KS_dict()</code></figcaption>
 </figure>
 
@@ -609,51 +609,51 @@ The array $x$ contains 64 decimal numbers, and is the concatenation of $K_1$, $K
   <div class="subfigure-grid-16">
     <!-- Row 1 -->
     <figure class="sub-item">
-      <img src="../assets/ksdict/Cadmium_Red_Light.png" id="fig:KS_dict_1" alt="(a)">
+      <img src="assets/ksdict/Cadmium_Red_Light.png" id="fig:KS_dict_1" alt="(a)">
       <figcaption>(a)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Cadmium_Red_Light_KS.png" id="fig:KS_dict_2" alt="(b)">
+      <img src="assets/ksdict/Cadmium_Red_Light_KS.png" id="fig:KS_dict_2" alt="(b)">
       <figcaption>(b)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Cadmium_Yellow_Med.png" id="fig:KS_dict_3" alt="(c)">
+      <img src="assets/ksdict/Cadmium_Yellow_Med.png" id="fig:KS_dict_3" alt="(c)">
       <figcaption>(c)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Cadmium_Yellow_Med_KS.png" id="fig:KS_dict_4" alt="(d)">
+      <img src="assets/ksdict/Cadmium_Yellow_Med_KS.png" id="fig:KS_dict_4" alt="(d)">
       <figcaption>(d)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Dioxazine_Purple.png" id="fig:KS_dict_5" alt="(e)">
+      <img src="assets/ksdict/Dioxazine_Purple.png" id="fig:KS_dict_5" alt="(e)">
       <figcaption>(e)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Dioxazine_Purple_KS.png" id="fig:KS_dict_6" alt="(f)">
+      <img src="assets/ksdict/Dioxazine_Purple_KS.png" id="fig:KS_dict_6" alt="(f)">
       <figcaption>(f)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Ivory_Black.png" id="fig:KS_dict_7" alt="(g)">
+      <img src="assets/ksdict/Ivory_Black.png" id="fig:KS_dict_7" alt="(g)">
       <figcaption>(g)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Ivory_Black_KS.png" id="fig:KS_dict_8" alt="(h)">
+      <img src="assets/ksdict/Ivory_Black_KS.png" id="fig:KS_dict_8" alt="(h)">
       <figcaption>(h)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Phthalo_Blue_Green.png" id="fig:KS_dict_9" alt="(i)">
+      <img src="assets/ksdict/Phthalo_Blue_Green.png" id="fig:KS_dict_9" alt="(i)">
       <figcaption>(i)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Phthalo_Blue_Green_KS.png" id="fig:KS_dict_10" alt="(j)">
+      <img src="assets/ksdict/Phthalo_Blue_Green_KS.png" id="fig:KS_dict_10" alt="(j)">
       <figcaption>(j)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Phthalo_Green_Blue.png" id="fig:KS_dict_11" alt="(k)">
+      <img src="assets/ksdict/Phthalo_Green_Blue.png" id="fig:KS_dict_11" alt="(k)">
       <figcaption>(k)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Phthalo_Green_Blue_KS.png" id="fig:KS_dict_12" alt="(l)">
+      <img src="assets/ksdict/Phthalo_Green_Blue_KS.png" id="fig:KS_dict_12" alt="(l)">
       <figcaption>(l)</figcaption>
     </figure>
   </div>
@@ -665,19 +665,19 @@ The array $x$ contains 64 decimal numbers, and is the concatenation of $K_1$, $K
 <figure id="fig:KS_dict_visualization_2" data-latex-placement="H">
   <div class="subfigure-grid-16">
     <figure class="sub-item">
-      <img src="../assets/ksdict/Titanium_White.png" id="fig:KS_dict_13" alt="(m)">
+      <img src="assets/ksdict/Titanium_White.png" id="fig:KS_dict_13" alt="(m)">
       <figcaption>(m)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Titanium_White_oleari.png" id="fig:KS_dict_14" alt="(n)">
+      <img src="assets/ksdict/Titanium_White_oleari.png" id="fig:KS_dict_14" alt="(n)">
       <figcaption>(n)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Ultramarine_Blue.png" id="fig:KS_dict_15" alt="(o)">
+      <img src="assets/ksdict/Ultramarine_Blue.png" id="fig:KS_dict_15" alt="(o)">
       <figcaption>(o)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/ksdict/Ultramarine_Blue_KS.png" id="fig:KS_dict_16" alt="(p)">
+      <img src="assets/ksdict/Ultramarine_Blue_KS.png" id="fig:KS_dict_16" alt="(p)">
       <figcaption>(p)</figcaption>
     </figure>
   </div>
@@ -695,11 +695,11 @@ Considering the primary source for formulation targets, for example photographs 
 
 <figure id="fig:gamut" data-latex-placement="H">
     <figure class="sub-item">
-      <img src="../assets/pandoc_tex_to_md/alphashape_1.png" style="width:100.0%" id="fig:alphashape_1" alt="(a)">
+      <img src="assets/pandoc_tex_to_md/alphashape_1.png" style="width:100.0%" id="fig:alphashape_1" alt="(a)">
       <figcaption>(a)</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/pandoc_tex_to_md/alphashape_2.png" style="width:100.0%" id="fig:alphashape_2" alt="(b)">
+      <img src="assets/pandoc_tex_to_md/alphashape_2.png" style="width:100.0%" id="fig:alphashape_2" alt="(b)">
       <figcaption>(b)</figcaption>
     </figure>
 <figcaption>Fig. 3.5: Approximate gamut of the acrylic paint dataset in CIELAB and its coverage of the sRGB color cube</figcaption>
@@ -716,7 +716,7 @@ For all valid candidates returned by those optimization methods, a metameric ind
 Part of the real world application of this color mixing process is the actual reproduction of the recipes using a scale. Thus, from the reference image in our image manipulation software, we extracted both a colormap and its color distribution by pixel count. The concentrations are converted to absolute weights required for this mixture, by using information about the digital reference image and the physical area to be painted. Once all targets have been processed, the function returns a formatted list of recipes.
 
 <figure id="fig:flowchart_unmix" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/unmix.png" style="width:90.0%" alt="Fig. 3.6: Simplified flowchart of the color formulation function calc_unmix_results()" />
+<img src="assets/pandoc_tex_to_md/unmix.png" style="width:90.0%" alt="Fig. 3.6: Simplified flowchart of the color formulation function calc_unmix_results()" />
 <figcaption aria-hidden="true">Fig. 3.6: Simplified flowchart of the color formulation function <code>calc_unmix_results()</code></figcaption>
 </figure>
 
@@ -766,15 +766,15 @@ For this approach, we chose to construct the problem close to those for comparab
 <div class="figure-row-3">
     <!-- Figure 1 -->
     <figure class="sub-figure">
-      <img src="../assets/pandoc_tex_to_md/flowchart_bfgs.png" id="fig:plot_a" alt="(a)">
+      <img src="assets/pandoc_tex_to_md/flowchart_bfgs.png" id="fig:plot_a" alt="(a)">
       <figcaption>(a)</figcaption>
     </figure>
     <figure class="sub-figure">
-      <img src="../assets/pandoc_tex_to_md/flowchart_jax.png" id="fig:plot_b" alt="(b)">
+      <img src="assets/pandoc_tex_to_md/flowchart_jax.png" id="fig:plot_b" alt="(b)">
       <figcaption>(b)</figcaption>
     </figure>
     <figure class="sub-figure">
-      <img src="../assets/pandoc_tex_to_md/flowchart_pso.png" id="fig:plot_c" alt="(c)">
+      <img src="assets/pandoc_tex_to_md/flowchart_pso.png" id="fig:plot_c" alt="(c)">
       <figcaption>(c)</figcaption>
     </figure>
   </div>
@@ -787,12 +787,12 @@ For this approach, we chose to construct the problem close to those for comparab
 The calculation methods L-BFGS-B, JAX, and PSO are compared in Tab. <a href="#tab:crossover2" data-reference-type="ref" data-reference="tab:crossover2">3.2</a> for different colorant characterization database sizes, providing the dimensionality of the search space. The dataset slices consist of the first $n$ colorants in the combined dictionary of characterized acrylic (Tab. <a href="#tab:paintladder_acrylic" data-reference-type="ref" data-reference="tab:paintladder_acrylic">3.1</a>) and oil paints (Tab. <a href="#tab:paintladder_oil" data-reference-type="ref" data-reference="tab:paintladder_oil">B.7</a>), the total length being $n=18$.
 
 <figure id="fig:crossover2" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/crossover_fin.png" alt="Fig. 3.8: Wall-clock time depending on the search space dimension, as the number of colorants, of the calculation methods" />
+<img src="assets/pandoc_tex_to_md/crossover_fin.png" alt="Fig. 3.8: Wall-clock time depending on the search space dimension, as the number of colorants, of the calculation methods" />
 <figcaption aria-hidden="true">Fig. 3.8: Wall-clock time depending on the search space dimension, as the number of colorants, of the calculation methods</figcaption>
 </figure>
 
 <figure id="tab:crossover2" data-latex-placement="H">
-<img src="../assets/tables/tab_crossover_2.png" style="width:90.0%" alt="Tab. 3.2: Comparison of the calculation method performance given the COCO2017val derived targets with Listing [code:algorithm_performance_comparison]" />
+<img src="assets/tables/tab_crossover_2.png" style="width:90.0%" alt="Tab. 3.2: Comparison of the calculation method performance given the COCO2017val derived targets with Listing [code:algorithm_performance_comparison]" />
 <figcaption aria-hidden="true">Tab. 3.2: Comparison of the calculation method performance given the COCO2017val derived targets with Listing [code:algorithm_performance_comparison]</figcaption>
 </figure>
 
@@ -821,39 +821,39 @@ The acceptable amount of quantization error caused by indexing an image’s colo
   <div class="figure-grid-3x3">
     <!-- Row 1 -->
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/01_overview_image.jpg" id="fig:sub1" alt="(a)">
+      <img src="assets/layers_batcher/01_overview_image.jpg" id="fig:sub1" alt="(a)">
       <figcaption>(a) Original Image <a id="citeback-Pexels2019-1"></a><a href="#ref-Pexels2019">[60]</a></figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Quantized_Result.jpg" id="fig:Pexels2019_indexed" alt="(b)">
+      <img src="assets/layers_batcher/Quantized_Result.jpg" id="fig:Pexels2019_indexed" alt="(b)">
       <figcaption>(b) Quantized Image</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Filtered_Colors.jpg" id="fig:Pexels2019_filtered" alt="(c)">
+      <img src="assets/layers_batcher/Filtered_Colors.jpg" id="fig:Pexels2019_filtered" alt="(c)">
       <figcaption>(c) Filtered Image</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Smoothed_Outlines.jpg" id="fig:sub4" alt="(d)">
+      <img src="assets/layers_batcher/Smoothed_Outlines.jpg" id="fig:sub4" alt="(d)">
       <figcaption>(d) Outline of the filtered image</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Paint_Labels.jpg" id="fig:sub5" alt="(e)">
+      <img src="assets/layers_batcher/Paint_Labels.jpg" id="fig:sub5" alt="(e)">
       <figcaption>(e) Labels with transparent background</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Color_Palette_Legend.jpg" id="fig:sub6" alt="(f)">
+      <img src="assets/layers_batcher/Color_Palette_Legend.jpg" id="fig:sub6" alt="(f)">
       <figcaption>(f) Legend with transparent background</figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Quantization_Error_Mean_DE00_2.jpg" id="fig:sub7" alt="(g)">
+      <img src="assets/layers_batcher/Quantization_Error_Mean_DE00_2.jpg" id="fig:sub7" alt="(g)">
       <figcaption class="arithmatex">(g) Original to quantized: <span class="arithmatex">\(\Delta E_{00} = 2.75\)</span></figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Smoothing_Loss_Mean_DE00_1.jpg" id="fig:sub8" alt="(h)">
+      <img src="assets/layers_batcher/Smoothing_Loss_Mean_DE00_1.jpg" id="fig:sub8" alt="(h)">
       <figcaption class="arithmatex">(h) Quantized to filtered: <span class="arithmatex">\(\Delta E_{00} = 1.40\)</span></figcaption>
     </figure>
     <figure class="sub-item">
-      <img src="../assets/layers_batcher/Original_to_Smoothed_Image_Mean_DE00_3.jpg" id="fig:sub9" alt="(i)">
+      <img src="assets/layers_batcher/Original_to_Smoothed_Image_Mean_DE00_3.jpg" id="fig:sub9" alt="(i)">
       <figcaption class="arithmatex">(i) Original to filtered: <span class="arithmatex">\(\Delta E_{00} = 3.09\)</span></figcaption>
     </figure>
   </div>
@@ -872,7 +872,7 @@ The calculated results attempt to predict the visual appearance of an opaque mix
 The color difference between the intended color and its mixed formulation is caused by the bias and uncertainty contributors in Fig. <a href="#fig:verification_error" data-reference-type="ref" data-reference="fig:verification_error">4.1</a>. The impact of these errors will be tested in Section <a href="#sec:verification_accuracy_of_results" data-reference-type="ref" data-reference="sec:verification_accuracy_of_results">4.2</a> by quantifying the color difference for formulated samples. The weighing and spectrophotometer error occur twice, once during reference measurement creation, and a second time when mixing the calculated formulation for the target color. Since these errors depend on the specific mixtures created, they are not the same in both instances.
 
 <figure id="fig:verification_error" data-latex-placement="h">
-<img src="../assets/pandoc_tex_to_md/error_sources.png" alt="Fig. 4.1: Chart of uncertainty contributors" />
+<img src="assets/pandoc_tex_to_md/error_sources.png" alt="Fig. 4.1: Chart of uncertainty contributors" />
 <figcaption aria-hidden="true">Fig. 4.1: Chart of uncertainty contributors</figcaption>
 </figure>
 
@@ -887,14 +887,14 @@ The repeatability is evaluated in the typical loading range for this application
 #### <a id="sec:spectrophotometer-error"></a>Spectrophotometer Error
 
 <figure id="fig:patch_irl">
-<img src="../assets/pandoc_tex_to_md/patch_irl.jpg" alt="Fig. 4.2: Paint patch surface" />
+<img src="assets/pandoc_tex_to_md/patch_irl.jpg" alt="Fig. 4.2: Paint patch surface" />
 <figcaption aria-hidden="true">Fig. 4.2: Paint patch surface</figcaption>
 </figure>
 
 Based on 5 measurement trials of the characterization patches used for generating the colorant characterization dataset used in Section <a href="#sec:verification_accuracy_of_results" data-reference-type="ref" data-reference="sec:verification_accuracy_of_results">4.2</a> to verify the formulation performance, we uncovered a heteroscedastic relationship between mean value and its SD, as seen in Fig. <a href="#fig:gof" data-reference-type="ref" data-reference="fig:gof">4.3</a>. Using only 5 data points per cell carries a lot of uncertainty, we therefore use a linear function to model this effect while increasing the number $n$ of measurements the SD metric is derived from.[^48] Causes of measurement bias include stray light due to uneven surfaces, instrument nonlinearities like wavelength and reflectance magnitude dependant error components, as described in Section <a href="#sec:theory_error_analysis" data-reference-type="ref" data-reference="sec:theory_error_analysis">2.4</a>, and surface impurities. The magnified paint patch surface in Fig. <a href="#fig:patch_irl" data-reference-type="ref" data-reference="fig:patch_irl">4.2</a> exhibits typical physical error contributors including lumps, holes and trapped fibers.
 
 <figure id="fig:gof" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/sample_plot_hetero.png" style="width:100.0%" alt="image" />
+<img src="assets/pandoc_tex_to_md/sample_plot_hetero.png" style="width:100.0%" alt="image" />
 <figcaption>Fig. 4.3: A cell’s mean value and its standard deviation show a characteristic relationship</figcaption>
 </figure>
 
@@ -905,13 +905,13 @@ The disagreement between the spectral reflectance factor prediction via the colo
 The chosen tint ladder approach is suitable to formulate a wide range of colors that use white as its main component, prevalent in paintings of realistic daylight scenes, but shows decreased accuracy for mixtures where the tint is not present. To exemplify this, we added a mixture of two colorants to the input dataset, where masstone is mixed with 1% Ivory Black. When calculating the RMSE between colorant dataset prediction and the measurements, as seen in Tab. <a href="#tab:ksdict_rmse" data-reference-type="ref" data-reference="tab:ksdict_rmse">4.1</a>, we observe that the RMSE is higher when applying the colorant dataset generated without the additional black tint measurement, referred to as CB, to the full measurement dataset. As to be expected, the lowest RMSE is observed where optimization and measurement dataset match. The RMSE also increases if the amount of measurements for the tint ladder is decreased. More patches per colorant result in a more certain representation of its true properties, since the optimization is constrained by more samples.[^49] We use a secondary set of paint patches, all of which are not part of the primary patches the colorant characterization dataset is based on. As these primary patches consist of paint ladders that take the path from its masstone towards the titanium white tint in color space, the secondary patches are ladders of two roughly complementary colorants in order to offer combinations with little overlap to the primary patches. Additionally, the same combinations are recreated by adding 50% titanium white to create lighter colors and also covering mixtures including three paints. All combinations are tabulated in Tab. <a href="#tab:verification_paintladder_acrylic" data-reference-type="ref" data-reference="tab:verification_paintladder_acrylic">B.8</a>. Including CB improves the match in general, and particularly for mixtures without white tint.
 
 <figure id="fig:sample_plot_hetero_residuals" data-latex-placement="H">
-<p><img src="../assets/pandoc_tex_to_md/sample_plot_hetero_residuals.png" alt="image" /><a id="fig:sample_plot_hetero_residuals"></a><span id="fig:sample_plot_hetero_residuals" data-label="fig:sample_plot_hetero_residuals"></span></p>
+<p><img src="assets/pandoc_tex_to_md/sample_plot_hetero_residuals.png" alt="image" /><a id="fig:sample_plot_hetero_residuals"></a><span id="fig:sample_plot_hetero_residuals" data-label="fig:sample_plot_hetero_residuals"></span></p>
 <figcaption>Fig. 4.4: Model residuals for “primary meas. excl. CB”</figcaption>
 </figure>
 
 
 <figure id="tab:ksdict_rmse" data-latex-placement="H">
-  <img src="../assets/tables/tab_4_1.png" alt="image" />
+  <img src="assets/tables/tab_4_1.png" alt="image" />
 <figcaption>Tab. 4.1: Comparisons between colorant datasets and physical measurements</figcaption>
 </figure>
 
@@ -930,7 +930,7 @@ Using the representative targets derived for the performance comparison in Secti
 Whether *PaintMixer* is on par with its two commercial alternatives, is answered by conducting a Friedman test with pairwise analysis based on the color differences produced by each system’s recipes. Based on the mean measured results, shown in Tab. <a href="#tab:eval_colordifferencepertarget" data-reference-type="ref" data-reference="tab:eval_colordifferencepertarget">4.2</a>, the Friedman test returns a p-value of $0.0007$. The post-hoc pairwise analysis around *PaintMixer* results in a p-value of $0.0039$ for *SensualLogic* and of $0.002$ for *TryColors* using the Wilcoxon signed-rank test <a id="citeback-Virtanen2020-4"></a>[\[35, p. v1.14.1\]](#ref-Virtanen2020). We deem these values significant and thereby confirm that *PaintMixer* outperforms its alternatives in this specific investigation.[^53]
 
 <figure id="tab:eval_colordifferencepertarget" data-latex-placement="H">
-  <img src="../assets/tables/tab_4_2.png" alt="image" />
+  <img src="assets/tables/tab_4_2.png" alt="image" />
 <figcaption class="arithmatex">Tab. 4.2: Color differences in <span class="arithmatex">\(\Delta E_{00}\)</span> for formulation system results comparison (lower is better)</figcaption>
 </figure>
 
@@ -970,7 +970,7 @@ Future research could evaluate alternative approaches to contact spectrophotomet
 
 
 <figure id="tab:scale_technical_data" data-latex-placement="H">
-<img src="../assets/tables/tab_b1.png" alt="Tab. B.1" />
+<img src="assets/tables/tab_b1.png" alt="Tab. B.1" />
 <figcaption aria-hidden="true">Tab. B.1: Weighing scale technical data  <a id="citeback-GG2025-1"></a><a href="#ref-GG2025">[45]</a></figcaption>
 </figure>
 
@@ -978,17 +978,17 @@ Future research could evaluate alternative approaches to contact spectrophotomet
 
 
 <figure id="tab:spreadsheet_input_format" data-latex-placement="H">
-<img src="../assets/tables/tab_b2.png" alt="Tab. B.2" />
+<img src="assets/tables/tab_b2.png" alt="Tab. B.2" />
 <figcaption aria-hidden="true">Tab. B.2: Spectrophotometer technical data <a id="citeback-variableinc2025-1"></a><a href="#ref-variableinc2025">[46]</a></figcaption>
 </figure>
 
 <figure id="tab:acrylics_technical_data" data-latex-placement="H">
-<img src="../assets/tables/tab_b5b.png" alt="Tab. B.5" />
+<img src="assets/tables/tab_b5b.png" alt="Tab. B.5" />
 <figcaption aria-hidden="true">Tab. B.3: Winsor & Newton Artist’s Oils paints information <a id="citeback-wn_wn_oil-1"></a><a href="#ref-wn_wn_oil">[61]</a></figcaption>
 </figure>
 
 <figure id="tab:acrylics_technical_data" data-latex-placement="H">
-<img src="../assets/tables/tab_b5.png" alt="Tab. B.5" />
+<img src="assets/tables/tab_b5.png" alt="Tab. B.5" />
 <figcaption aria-hidden="true">Tab. B.5: Winsor & Newton Professional Acrylics paints information <a id="citeback-wn_acrylic-1"></a><a href="#ref-wn_acrylic">[62]</a></figcaption>
 </figure>
 
@@ -1001,58 +1001,58 @@ Future research could evaluate alternative approaches to contact spectrophotomet
 We created a measurement dataset for oil paints to verify that the implementation also works for oil paints and pigments outside the acrylic dataset.
 
 <figure id="fig:patches_oil_v2" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/patches_oil_v2.jpg" alt="Fig. B.1: Oil paint ladders" />
+<img src="assets/pandoc_tex_to_md/patches_oil_v2.jpg" alt="Fig. B.1: Oil paint ladders" />
 <figcaption aria-hidden="true">Fig. B.1: Oil paint ladders</figcaption>
 </figure>
 
 <figure id="tab:paintladder_oil" data-latex-placement="H">
-<img src="../assets/tables/tab_paintladder_oil.png" alt="Tab. B.7: Grid of paint mixtures used for colorant characterization of oil paints (in percent of weight)" />
+<img src="assets/tables/tab_paintladder_oil.png" alt="Tab. B.7: Grid of paint mixtures used for colorant characterization of oil paints (in percent of weight)" />
 <figcaption aria-hidden="true">Tab. B.7: Grid of paint mixtures used for colorant characterization of oil paints (in percent of weight)</figcaption>
 </figure>
 
 <figure id="fig:validation_patches" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/patches_validation2.jpg" alt="Fig. B.2: Grid of paint patches to evaluate the colorant characterization of the acrylic dataset" />
+<img src="assets/pandoc_tex_to_md/patches_validation2.jpg" alt="Fig. B.2: Grid of paint patches to evaluate the colorant characterization of the acrylic dataset" />
 <figcaption aria-hidden="true">Fig. B.2: Grid of paint patches to evaluate the colorant characterization of the acrylic dataset</figcaption>
 </figure>
 
 <figure id="tab:verification_paintladder_acrylic" data-latex-placement="H">
-<img src="../assets/tables/tab_b8.png" alt="Tab. B.8" />
+<img src="assets/tables/tab_b8.png" alt="Tab. B.8" />
 <figcaption aria-hidden="true">Tab. B.8: Grid of paint mixtures to evaluate the colorant characterization of the acrylic dataset (in percent of weight)</figcaption>
 </figure>
 
 <figure id="tab:spreadsheet_input_format" data-latex-placement="H">
-<img src="../assets/tables/tab_b9.png" alt="Tab. B.9" />
+<img src="assets/tables/tab_b9.png" alt="Tab. B.9" />
 <figcaption aria-hidden="true">Tab. B.9: Format of the physical measurement input spreadsheet format</figcaption>
 </figure>
 
 ### <a id="sec:formulation_recipes"></a>B.3 Supplementary Figures and Tables
 
 <figure id="tab:verification_cocoCB_weight" data-latex-placement="H">
-<img src="../assets/tables/tab_b10.png" alt="Tab. B.10" />
+<img src="assets/tables/tab_b10.png" alt="Tab. B.10" />
 <figcaption aria-hidden="true">Tab. B.10: Solution recipes for the COCO2017val top 10 values using the acrylic paint set in reference to D50 illuminant with CB characterization with PaintMixer</figcaption>
 </figure>
 
 
 <figure id="tab:verification_tc_coco_weight" data-latex-placement="H">
-<img src="../assets/tables/tab_b11.png" alt="Tab. B.11" />
+<img src="assets/tables/tab_b11.png" alt="Tab. B.11" />
 <figcaption aria-hidden="true">Tab. B.11: Solution recipes for the COCO2017val top 10 values using the acrylic paint set with TryColors</figcaption>
 </figure>
 
 <figure id="tab:verification_sl_coco_weight" data-latex-placement="H">
-<img src="../assets/tables/tab_b12.png" alt="Tab. B.12" />
+<img src="assets/tables/tab_b12.png" alt="Tab. B.12" />
 <figcaption aria-hidden="true">Tab. B.12: Solution recipes for the COCO2017val top 10 values; using acrylic paint set and D50 illuminant with SensualLogic</figcaption>
 </figure>
 
 
 <figure id="fig:gamut_varnish" data-latex-placement="H">
-<img src="../assets/pandoc_tex_to_md/alphashape_2_2.png" style="width:100.0%" alt="Fig. B.3" />
+<img src="assets/pandoc_tex_to_md/alphashape_2_2.png" style="width:100.0%" alt="Fig. B.3" />
 <figcaption>Fig. B.3: Approximate gamut of the acrylic paint dataset in CIELAB with varnish by setting <span class="arithmatex">\(K_{\text{inst}} = 0\)</span> (black area) and the sRGB color space (gray area)</figcaption>
 </figure>
 
 ### <a id="sec:gimp_setup"></a>8.4 Reference Image Processing Plug-in
 
 <figure id="fig:outlined3_gui">
-<img src="../assets/pandoc_tex_to_md/GUI.png" alt="Fig. B.4: Plug-in GUI" />
+<img src="assets/pandoc_tex_to_md/GUI.png" alt="Fig. B.4: Plug-in GUI" />
 <figcaption aria-hidden="true">Fig. 8.4: Plug-in GUI</figcaption>
 </figure>
 
@@ -1067,7 +1067,7 @@ This project provides a color formulation system for artist’s paints by implem
 **AI Tool Usage Disclaimer:** In part, AI-based tools were used to assist during the implementation of this codebase for occasional debugging and questions related to basic syntax and usage of native and third-party functions. AI was used to create boilerplate docstrings from the type hints. All code has been reviewed, and tested line-by-line by the author. The author considers this usage as minor, similar to using package documentation.
 
 <figure id="fig:pm_dir_overview" data-latex-placement="h">
-<img src="../assets/tables/fig_b5.png" style="width:100.0%"  alt="Fig. B.5" />
+<img src="assets/tables/fig_b5.png" style="width:100.0%"  alt="Fig. B.5" />
 <figcaption>Fig. B.5: Overview of the package’s file structure</figcaption>
 </figure>
 
